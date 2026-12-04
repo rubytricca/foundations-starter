@@ -1,23 +1,41 @@
-#write code that helps users decide what wear based on the weather
-#the program should first ask what the temperature is, then ask if there
-#is preciptation, and if its windy,
+#write two functions that help users decide what wear based on the weather
+#the first function should use a loop and conditionals to ask the user for a temperature
+#input  in celcius, and then determine whether it is cold, chilly, warm or hot
+#The program should then tell the user what to wear based on the weather
 
 
-def getting_dressed:
-    while:
+def weather():
+    while True:
         temp = int(input("what is the temperature celcius?: "))
         if temp <  7:
-            return cold
+            return ("cold")
         elif 7 < temp < 15:
-            return chilly
+            return ("chilly")
         elif 15 < temp < 20:
-            return warm
+            return ("warm")
         else:
-            return hot
-    while:
-        precipitation = input("is there precipitation outside? answer yes or no: ")
-        if precipitation == "yes":
-            input("is there the 
+            return ("hot")
         
+def getting_dressed(weather):
+    if "cold":
+        print("bundle up! make sure to wear a warm jacket, boots, and a hat")
+    elif "chilly":
+        print("wear a lightweight jacket")
+    elif "warm":
+        print("no need for a jacket!")
+    elif "hot":
+        print("wear lightweight clothes and bring a waterbottle!")
+     
+def main():
+    weather()
+    getting_dressed(weather)
+    
+if __name__ == '__main__':
+    main()
 
     
+    
+
+    
+        
+        
